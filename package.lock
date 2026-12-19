@@ -1,0 +1,9 @@
+sdk: ^2.0.1-pre.80
+prefixes:
+  esp32-cam: toit-cam
+packages:
+  toit-cam:
+    url: github.com/close2/toit-cam
+    name: esp32-cam
+    version: 0.1.0
+    hash: 7491423d55fe3a8f48c10ed6c68260c8c5ccddf8

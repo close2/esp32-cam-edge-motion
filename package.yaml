@@ -1,0 +1,9 @@
+name: esp32-cam-edge-motion
+description: Zero-copy grayscale motion detector triggering high-res JPEG evidence sealed with PSA SHA-256 and AES-128-GCM.
+license: 0BSD
+environment:
+  sdk: ^2.0.1-pre.80
+dependencies:
+  esp32-cam:
+    url: github.com/close2/toit-cam
+    version: ^0.1.0
