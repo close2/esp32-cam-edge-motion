@@ -43,4 +43,4 @@ This demo needs a Toit firmware with `esp32.dvp` (ESP-IDF 6.1.1, `CONFIG_TOIT_EN
 
 ## Dependencies
 
-`esp32-cam` is pinned by `package.lock` to [close2/toit-cam](https://github.com/close2/toit-cam) `v0.1.0` (declared by URL in `package.yaml`; the package is not in the registry, so `toit pkg install` with a package name will not find it).
+`esp32-cam` is pinned by `package.lock` to [close2/toit-cam](https://github.com/close2/toit-cam) `v0.1.1` (declared by URL in `package.yaml`; the package is not in the registry, so `toit pkg install` with a package name will not find it).
