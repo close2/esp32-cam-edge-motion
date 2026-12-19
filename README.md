@@ -39,7 +39,7 @@ toit run --project-root . tests/motion-test.toit
 
 ## Firmware
 
-This demo needs a Toit firmware with `esp32.dvp` (ESP-IDF 6.1.1, `CONFIG_TOIT_ENABLE_DVP=y`; for the AI-Thinker ESP32-CAM use an `esp32-spiram` envelope). Most of that is not yet in an official Toit release. Which pull requests are required, how to build the firmware, and what to migrate once they are merged is tracked in [close2/toit-esp32-cam-stack](https://github.com/close2/toit-esp32-cam-stack).
+This demo needs a Toit firmware with `esp32.dvp` (ESP-IDF 6.1.1, `CONFIG_TOIT_ENABLE_DVP=y`; for the AI-Thinker ESP32-CAM use an `esp32-spiram` envelope). Most of that is not yet in an official Toit release. Which pull requests are required, how to build the firmware, and what to migrate once they are merged is tracked in [close2/toit-pending-changes](https://github.com/close2/toit-pending-changes).
 
 ## Dependencies
 
